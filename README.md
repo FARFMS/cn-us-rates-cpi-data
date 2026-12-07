@@ -35,3 +35,10 @@ data.csv 的 sha256、各来源取数状态（fetch.cn_ok / fetch.us_ok）与已
     https://cdn.jsdelivr.net/gh/FARFMS/cn-us-rates-cpi-data@<提交号>/data.csv
 
 数据截至月份以 meta.json 的 last_month 为准（当前为 2026-11）。
+
+
+## sz_index_daily.csv 与 sz_meta.json（深证成指 399001 日线）
+
+`date,close`，一个交易日一行，1991-04-03 起收盘为编制机构官方 4 位小数；主源
+（国证指数）失败时备源东方财富只在尾部追加新交易日，均失败则沿用上一版并在
+sz_meta.json 标 `ok=false` 与原因（fetched_at 为最近一次数据实际更新时间）。
