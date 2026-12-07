@@ -34,7 +34,7 @@ data.csv 的 sha256、各来源取数状态（fetch.cn_ok / fetch.us_ok）与已
 
     https://cdn.jsdelivr.net/gh/FARFMS/cn-us-rates-cpi-data@<提交号>/data.csv
 
-数据截至月份以 meta.json 的 last_month 为准（当前为 2026-11）。
+数据截至月份以 meta.json 的 last_month 为准（当前为 2026-10）。
 
 
 ## sz_index_daily.csv 与 sz_meta.json（深证成指 399001 日线）
