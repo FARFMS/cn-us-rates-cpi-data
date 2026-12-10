@@ -1,17 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T11:48:12Z",
+  "generated_at": "2026-12-10T15:48:19Z",
   "source_commit": "cea5c178a5c99a2b4aa106d5ad24046dc0927945",
   "rows": 443,
   "last_month": "2026-11",
-  "data_sha256": "179778813d440ebee905d8089db527a906407bd9afe1909e0a1b57b69a5e6dc9",
+  "data_sha256": "42a79f4b03df75786d203b339ee1aafe66907fdd5a61371a17fe4f6ea1515c35",
   "fetch": {
     "cn_ok": true,
     "us_ok": true
   },
   "notes": [
     "「美国CPI同比」2025-10 缺值（官方未发布）",
-    "「美国CPI同比」2026-10 为空：上年同月基数缺失",
-    "「美国CPI同比」最新值止于 2026-09（其后月份尚未发布）"
+    "「美国CPI同比」2026-10 缺值（官方未发布）"
   ]
 }
