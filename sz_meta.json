@@ -2,10 +2,10 @@
   "schema": 1,
   "ok": true,
   "source": "国证指数（主源，全量）",
-  "fetched_at": "2026-12-10T19:46:05Z",
-  "rows": 8737,
+  "fetched_at": "2026-12-11T19:53:47Z",
+  "rows": 8738,
   "first_date": "1991-04-03",
-  "last_date": "2026-12-10",
-  "data_sha256": "79015159072ef5d383ae9a4c5063cbdf5dc60ec21983fc0bbb17edfd4d96afdc",
+  "last_date": "2026-12-11",
+  "data_sha256": "879db171d497d1d7b9bde98c7fcbc6c5f473c285e2cbf4d31db75086f837ece2",
   "note": "主源国证指数（399001 编制机构深圳证券信息有限公司官方接口）全历史取回并经 fetch_sz_index.py 校验（表头/日期严格递增/收盘为官方 4 位小数字面量/首日 1991-04-03/行数 ≥ 8000/无回退/行数不少于已有文件），全量覆盖。"
 }
