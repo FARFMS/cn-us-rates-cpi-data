@@ -1,16 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T19:29:42Z",
+  "generated_at": "2026-12-23T11:38:25Z",
   "source_commit": "cea5c178a5c99a2b4aa106d5ad24046dc0927945",
-  "rows": 443,
-  "last_month": "2026-11",
-  "data_sha256": "6d5a8377ee42c92d24cf65dceb40f0e9c1b1ae0304556a7983339fcc19077fc4",
+  "rows": 442,
+  "last_month": "2026-10",
+  "data_sha256": "682e1eae73b1f4392ccab872498c5d68079dc2a94a8499c1389d93436c4deef4",
   "fetch": {
-    "cn_ok": true,
+    "cn_ok": false,
     "us_ok": false
   },
   "notes": [
-    "「美国联邦基金利率」最新值止于 2026-10（其后月份尚未发布）",
     "「美国CPI同比」2025-10 缺值（官方未发布）",
     "「美国CPI同比」2026-10 为空：上年同月基数缺失",
     "「美国CPI同比」最新值止于 2026-09（其后月份尚未发布）"
