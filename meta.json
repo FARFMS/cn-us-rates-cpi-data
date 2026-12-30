@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T16:18:36Z",
+  "generated_at": "2026-12-30T22:16:44Z",
   "source_commit": "cea5c178a5c99a2b4aa106d5ad24046dc0927945",
   "rows": 443,
   "last_month": "2026-11",
   "data_sha256": "6d5a8377ee42c92d24cf65dceb40f0e9c1b1ae0304556a7983339fcc19077fc4",
   "fetch": {
-    "cn_ok": false,
+    "cn_ok": true,
     "us_ok": false
   },
   "notes": [
