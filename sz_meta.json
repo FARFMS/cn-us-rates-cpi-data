@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "ok": false,
-  "source": "沿用上一版（未取到新数据）",
+  "ok": true,
+  "source": "国证指数（主源，全量）",
   "fetched_at": "2026-12-29T19:54:10Z",
   "rows": 8750,
   "first_date": "1991-04-03",
   "last_date": "2026-12-29",
   "data_sha256": "020b74bf2d570d05d256526827bba97f5cb56e231aac30497ccafdb6ae95dc50",
-  "note": "主源失败（主源取数步骤失败（SZ_FETCH_OK=0；原因见取数脚本 stderr 与工作流日志））；备源亦不可用（备源东方财富取数失败：GET 失败（共尝试 3 次）https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&klt=101&fqt=0&beg=19900101&end=20500101&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61：RemoteDisconnected('Remote end closed connection without response')）——沿用上一版已发布内容（截至 2026-12-29），本次未取到新数据。"
+  "note": "主源国证指数（399001 编制机构深圳证券信息有限公司官方接口）全历史取回并经 fetch_sz_index.py 校验（表头/日期严格递增/收盘为官方 4 位小数字面量/首日 1991-04-03/行数 ≥ 8000/无回退/行数不少于已有文件），全量覆盖。"
 }
